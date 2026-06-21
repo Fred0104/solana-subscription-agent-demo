@@ -1,0 +1,18 @@
+{
+  "name": "solana-subscription-agent-demo",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "A runnable TypeScript demo showing how an AI agent can plan and collect Solana subscription payments under allowance constraints.",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "demo": "tsx src/demo.ts",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.34",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  }
+}
