@@ -1,4 +1,4 @@
-﻿# Solana Subscription Allowance Agent Demo
+# Solana Subscription Allowance Agent Demo
 
 A runnable TypeScript demo for the Superteam bounty **"Technical Demo: Solana Native Subscriptions & Allowances Code Sample"**.
 

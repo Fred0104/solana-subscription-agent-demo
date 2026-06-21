@@ -1,4 +1,4 @@
-﻿import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from 'vitest';
 import { MONTHLY, type Invoice, type SubscriberAllowance, type SubscriptionPlan } from '../src/model.js';
 import { planCollections } from '../src/planner.js';
 

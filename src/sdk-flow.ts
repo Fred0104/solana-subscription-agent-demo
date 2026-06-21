@@ -1,4 +1,4 @@
-﻿import type { CollectionAction, SubscriptionPlan } from './model.js';
+import type { CollectionAction, SubscriptionPlan } from './model.js';
 
 export type SdkStep = {
   label: string;

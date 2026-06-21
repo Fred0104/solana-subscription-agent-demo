@@ -1,4 +1,4 @@
-﻿export type UnixSeconds = number;
+export type UnixSeconds = number;
 
 export type BillingPeriod = {
   /** Human label for logs, e.g. "monthly". */

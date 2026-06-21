@@ -1,4 +1,4 @@
-﻿import { MONTHLY, formatToken, type Invoice, type SubscriberAllowance, type SubscriptionPlan } from './model.js';
+import { MONTHLY, formatToken, type Invoice, type SubscriberAllowance, type SubscriptionPlan } from './model.js';
 import { planCollections } from './planner.js';
 import { describeSdkFlow } from './sdk-flow.js';
 
